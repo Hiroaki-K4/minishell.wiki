@@ -1,3 +1,4 @@
 - [syamashiのブログ](https://note.com/syamashi/n/na31efe927b41)
 - [fukadaのブログ](https://nafuka.hatenablog.com/entry/2021/03/29/194200)
 - [JUNのブログ](https://jun-networks.hatenablog.com/entry/2021/07/02/034002)
+- [aosaのpdf](http://m-takagi.github.io/aosa-ja/aosa.pdf)
