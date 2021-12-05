@@ -3,3 +3,4 @@
 - [JUNのブログ](https://jun-networks.hatenablog.com/entry/2021/07/02/034002)
 - [aosaのpdf](http://m-takagi.github.io/aosa-ja/aosa.pdf)
 - [shellの文字列分解と環境変数展開を再実装した](https://qiita.com/ToYeah0102/items/4c980440ed790d110a7f)
+- [man of bash](https://linuxjm.osdn.jp/html/GNU_bash/man1/bash.1.html)
