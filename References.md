@@ -4,3 +4,4 @@
 - [aosaのpdf](http://m-takagi.github.io/aosa-ja/aosa.pdf)
 - [shellの文字列分解と環境変数展開を再実装した](https://qiita.com/ToYeah0102/items/4c980440ed790d110a7f)
 - [man of bash](https://linuxjm.osdn.jp/html/GNU_bash/man1/bash.1.html)
+- [Shell Command Language](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/V3_chap02.html#tag_18_06_04)
