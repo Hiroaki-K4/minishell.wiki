@@ -6,3 +6,4 @@
 - [man of bash](https://linuxjm.osdn.jp/html/GNU_bash/man1/bash.1.html)
 - [Shell Command Language](https://pubs.opengroup.org/onlinepubs/9699919799/utilities/V3_chap02.html#tag_18_06_04)
 - [Bash Reference Manual](https://www.gnu.org/software/bash/manual/bash.html)
+- [bash.git](https://git.savannah.gnu.org/cgit/bash.git/tree)
