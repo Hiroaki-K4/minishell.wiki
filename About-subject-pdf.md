@@ -10,7 +10,7 @@
 - env with no options or arguments
 - exit with no options
 
-## Quarts
+## Quotes
 - ’ inhibit all interpretation of a sequence of characters.
 - " inhibit all interpretation of a sequence of characters except for $.
 
